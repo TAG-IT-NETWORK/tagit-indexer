@@ -12,5 +12,17 @@
     "@graphprotocol/graph-cli": "0.98.1",
     "@graphprotocol/graph-ts": "0.35.1",
     "matchstick-as": "0.6.0"
+  },
+  "overrides": {
+    "@graphprotocol/graph-cli@0.98.1": {
+      "undici": "7.30.1",
+      "js-yaml": "4.3.2",
+      "immutable": "5.1.8",
+      "glob@11.0.3": "11.1.0"
+    },
+    "gluegun@5.2.0": {
+      "cross-spawn": "7.1.2",
+      "ejs": "3.1.10"
+    }
   }
 }
